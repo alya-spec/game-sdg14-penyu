@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Penyu Laut SDG 14</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <!-- Canvas Saiz Menegak -->
+        <canvas id="gameCanvas" width="400" height="650"></canvas>
+
+        <!-- Popup Borang Nama & Simpan Skor (Menang 100 Markah / Game Over) -->
+        <div id="end-screen" class="overlay hide">
+            <h2 id="endTitle">TAHNIAH! 🎉</h2>
+            <p id="endMessage">Anda berjaya capai 100 markah!</p>
+            <p id="finalScoreText">Skor Akhir: 100</p>
+            
+            <input type="text" id="playerName" placeholder="Masukkan Nama Anda..." />
+            <button id="submitBtn">Hantar Skor Ke Google Sheet</button>
+            <p id="statusMsg"></p>
+            <button id="restartBtn" class="secondary-btn hide">Main Semula</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
